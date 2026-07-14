@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OkOtvet — умная автоматизация ответов для бизнеса</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #F4F9F4;
+      color: #2D3748;
+    }
+    .bg-primary {
+      background-color: #F4F9F4;
+    }
+    .bg-accent {
+      background-color: #4A7C59;
+    }
+    .bg-secondary {
+      background-color: #E8EDE9;
+    }
+    .text-accent {
+      color: #4A7C59;
+    }
+    .border-accent {
+      border-color: #4A7C59;
+    }
+    .hover\:bg-accent-dark:hover {
+      background-color: #3A6A49;
+    }
+    .shadow-soft {
+      box-shadow: 0 4px 20px rgba(74, 124, 89, 0.08);
+    }
+    .shadow-soft-hover:hover {
+      box-shadow: 0 8px 30px rgba(74, 124, 89, 0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="bg-white/90 backdrop-blur-sm border-b border-[#E8EDE9] py-4 fixed w-full top-0 z-50">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-2xl font-light text-accent">
+        Ok<span class="font-semibold text-accent">Otvet</span>
+        <span class="text-sm font-light text-gray-400 ml-2">| ответы без границ</span>
+      </div>
+      <nav class="space-x-6 text-sm font-medium">
+        <a href="#features" class="hover:text-accent transition-colors">Возможности</a>
+        <a href="#about" class="hover:text-accent transition-colors">О проекте</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Герой -->
+  <section class="container mx-auto px-4 pt-32 pb-16">
+    <div class="bg-gradient-to-br from-[#F4F9F4] via-white to-[#E8EDE9] rounded-3xl py-20 px-6 text-center shadow-soft">
+      <div class="max-w-3xl mx-auto">
+        <span class="inline-block bg-accent/10 text-accent px-4 py-1 rounded-full text-sm font-medium mb-4">
+          ✦ Экономия времени и ресурсов
+        </span>
+        <h1 class="text-4xl md:text-6xl font-light leading-tight text-gray-800">
+          Умная автоматизация<br />
+          <span class="font-semibold text-accent">работы с отзывами покупателей</span>
+        </h1>
+        <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+          Экономьте время и оптимизируйте затраты на обработку отзывов. 
+          <span class="font-medium text-accent">Без премиум-подписок</span> на маркетплейсах. 
+          Круглосуточный мониторинг и оперативная подготовка ответов.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#contact" class="inline-block bg-accent hover:bg-[#3A6A49] text-white font-medium py-3 px-8 rounded-full shadow-lg transition-all shadow-soft-hover">
+            Начать экономить время
+          </a>
+          <a href="#features" class="inline-block bg-white hover:bg-gray-50 text-gray-700 font-medium py-3 px-8 rounded-full shadow-md transition-all border border-[#E8EDE9]">
+            Узнать подробнее
+          </a>
+        </div>
+        <p class="mt-6 text-sm text-gray-400">
+          Бесплатная консультация • Настройка за 1 день
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Возможности -->
+  <section id="features" class="container mx-auto px-4 py-16">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-accent/10 text-accent px-4 py-1 rounded-full text-sm font-medium mb-3">
+        ✦ Ключевые преимущества
+      </span>
+      <h2 class="text-3xl md:text-4xl font-light text-gray-800">
+        Что даёт <span class="font-semibold text-accent">OkOtvet</span> вашему бизнесу
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-soft border border-[#E8EDE9] hover:shadow-soft-hover transition-all">
+        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mb-4">
+          <span class="text-accent text-xl">⏱</span>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">Экономия времени</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Автоматическая обработка отзывов сокращает время реакции в 5 раз. Ваши менеджеры занимаются стратегией, а не рутиной.
+        </p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-soft border border-[#E8EDE9] hover:shadow-soft-hover transition-all">
+        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mb-4">
+          <span class="text-accent text-xl"></span>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">Без премиум-подписок</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Не нужны дорогие подписки маркетплейсов и рискованные API-ключи. Работает прямо "из коробки".
+        </p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-soft border border-[#E8EDE9] hover:shadow-soft-hover transition-all">
+        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mb-4">
+          <span class="text-accent text-xl"></span>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">24/7 мониторинг</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Круглосуточный сбор и анализ новых отзывов. Вы не пропускаете ни одного сообщения — даже в выходные.
+        </p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-soft border border-[#E8EDE9] hover:shadow-soft-hover transition-all">
+        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mb-4">
+          <span class="text-accent text-xl">✍️</span>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">Оперативные ответы</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Готовые шаблоны и AI-ассистент для быстрой подготовки персонализированных ответов на любой отзыв.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- О проекте -->
+  <section id="about" class="container mx-auto px-4 py-16">
+    <div class="bg-gradient-to-br from-white to-[#F4F9F4] rounded-3xl py-16 px-6 shadow-soft max-w-4xl mx-auto text-center">
+      <span class="inline-block bg-accent/10 text-accent px-4 py-1 rounded-full text-sm font-medium mb-4">
+        ✦ О проекте
+      </span>
+      <h2 class="text-3xl md:text-4xl font-light text-gray-800 mb-6">
+        Почему <span class="font-semibold text-accent">OkOtvet</span>
+      </h2>
+      <p class="text-gray-600 text-lg leading-relaxed max-w-2xl mx-auto">
+        Мы создали OkOtvet, чтобы освободить бизнес от рутины работы с отзывами. 
+        Наша платформа <span class="font-medium text-accent">экономит ваше время</span>, 
+        не требует премиум-подписок и даёт полный контроль над коммуникацией с клиентами. 
+        <span class="block mt-4 text-accent font-medium">
+          Простота. Надёжность. Прозрачность.
+        </span>
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-6 text-sm text-gray-500">
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 bg-accent rounded-full"></span> Настройка за 1 день
+        </span>
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 bg-accent rounded-full"></span> Без скрытых платежей
+        </span>
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 bg-accent rounded-full"></span> Поддержка 24/7
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты / Форма заявки -->
+  <section id="contact" class="container mx-auto px-4 py-16">
+    <div class="bg-white rounded-3xl shadow-soft border border-[#E8EDE9] py-12 px-6 max-w-2xl mx-auto">
+      <div class="text-center mb-8">
+        <span class="inline-block bg-accent/10 text-accent px-4 py-1 rounded-full text-sm font-medium mb-3">
+          ✦ Начните экономить время
+        </span>
+        <h2 class="text-3xl font-light text-gray-800">
+          Оставьте <span class="font-semibold text-accent">заявку</span>
+        </h2>
+        <p class="text-gray-500 text-sm mt-2">
+          Мы свяжемся с вами и подберём оптимальное решение для вашего бизнеса
+        </p>
+      </div>
+      <form class="space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Ваше имя</label>
+          <input type="text" id="name" name="name" placeholder="Иван Иванов" required class="w-full px-4 py-3 bg-[#F9FAF9] border border-[#E8EDE9] rounded-xl focus:ring-2 focus:ring-accent focus:border-accent focus:outline-none transition" />
+        </div>
+        <div>
+          <label for="contact" class="block text-sm font-medium text-gray-700 mb-1">Телефон или Email</label>
+          <input type="text" id="contact" name="contact" placeholder="+7 999 319-75-03 или email@example.com" required class="w-full px-4 py-3 bg-[#F9FAF9] border border-[#E8EDE9] rounded-xl focus:ring-2 focus:ring-accent focus:border-accent focus:outline-none transition" />
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Сообщение (необязательно)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Опишите вашу задачу или вопрос" class="w-full px-4 py-3 bg-[#F9FAF9] border border-[#E8EDE9] rounded-xl focus:ring-2 focus:ring-accent focus:border-accent focus:outline-none transition resize-y"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-accent hover:bg-[#3A6A49] text-white font-medium py-3 rounded-xl transition-all shadow-md hover:shadow-lg">
+          Отправить заявку
+        </button>
+      </form>
+      <div class="mt-6 text-center">
+        <p class="text-sm text-gray-500">
+          Или свяжитесь с нами напрямую:
+        </p>
+        <p class="text-accent font-medium mt-1">
+          <a href="tel:+79993197503" class="hover:underline">+7 999 319-75-03</a>
+        </p>
+        <p class="text-gray-500 text-sm mt-1">
+          <a href="mailto:hello@okotvet.ru" class="hover:text-accent transition">hello@okotvet.ru</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="bg-white border-t border-[#E8EDE9] py-8 text-center text-gray-500 text-sm">
+    <div class="container mx-auto px-4">
+      <p class="font-light text-accent">OkOtvet</p>
+      <p class="mt-1">&copy; 2026. Все права защищены.</p>
+      <div class="mt-2 flex flex-wrap justify-center gap-4 text-xs">
+        <a href="tel:+79993197503" class="hover:text-accent transition">+7 999 319-75-03</a>
+        <span class="text-[#E8EDE9]">|</span>
+        <a href="mailto:hello@okotvet.ru" class="hover:text-accent transition">hello@okotvet.ru</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
